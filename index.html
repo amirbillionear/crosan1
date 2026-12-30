@@ -1,0 +1,1965 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مزون لوَن — نانوایی پاریس</title>
+  <meta name="description" content="نانوایی پاریسی برای نان، شیرینی لایه‌ای و صبح‌های دل‌نشین. تخمیر طبیعی، پخت تازه هر روز در قلب شهر." />
+  <meta property="og:title" content="مزون لوَن — نانوایی پاریس" />
+  <meta property="og:description" content="نانوایی پاریسی برای نان، شیرینی لایه‌ای و صبح‌های دل‌نشین. تخمیر طبیعی، پخت تازه هر روز در قلب شهر." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#2A1C12" />
+
+  <!-- Critical network hints -->
+  <link rel="preconnect" href="https://images.higgs.ai" crossorigin />
+  <link rel="preconnect" href="https://d8j0ntlcm91z4.cloudfront.net" crossorigin />
+  <link rel="dns-prefetch" href="https://unpkg.com" />
+
+  <!-- Self-hosted Persian variable/subset WOFF2 fonts (Modam Condensed + Peyda) -->
+  <link rel="preload" href="/fonts/ModamFaNumWeb-BlackCondensed.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/ModamFaNumWeb-ExtraBoldCondensed.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/PeydaWeb-Medium.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Preload hero plate for fastest LCP -->
+  <link
+    rel="preload"
+    as="image"
+    fetchpriority="high"
+    href="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261216_070327_a440d569-421d-4d66-9f86-f1d23a33a8c0.png&w=1920&q=82"
+  />
+
+  <style>
+    @font-face {
+      font-family: 'ModamCondensed';
+      src: url('/fonts/ModamFaNumWeb-BlackCondensed.woff2') format('woff2');
+      font-weight: 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'ModamCondensed';
+      src: url('/fonts/ModamFaNumWeb-ExtraBoldCondensed.woff2') format('woff2');
+      font-weight: 800;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Peyda';
+      src: url('/fonts/PeydaWeb-Medium.woff2') format('woff2');
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Peyda';
+      src: url('/fonts/PeydaWeb-SemiBold.woff2') format('woff2');
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root {
+      --cream: #FBF4E2;
+      --butter: #F1D58A;
+      --sky: #CFE0F4;
+      --cocoa: #5A3418;
+      --ink: #2A1C12;
+      --deep: #451E0F;
+      --card: #F6EEDF;
+      --stage-bg: #c9b9a3;
+      --rule: 1.5px solid rgba(90, 52, 24, 0.35);
+      --rule-strong: 1.5px solid rgba(90, 52, 24, 0.4);
+
+      --font-display: 'ModamCondensed', system-ui, sans-serif;
+      --font-body: 'Peyda', system-ui, -apple-system, sans-serif;
+
+      --v: min(calc(100vw / 1440), calc(100vh / 712));
+      --u: calc(min(100vw, 1680px) / 1440);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background: var(--ink);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-weight: 500;
+      background: var(--ink);
+      color: var(--ink);
+      overflow-x: clip;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--cocoa);
+      outline-offset: 3px;
+    }
+
+    .foot a:focus-visible {
+      outline-color: var(--butter);
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    /* Display font helper — zero letter-spacing for crisp connected Persian script */
+    .d {
+      font-family: var(--font-display);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    .num {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    /* ============================================================
+       SCROLL FILM & STAGE
+       ============================================================ */
+    #film {
+      position: relative;
+      height: calc(100vh + 440vh);
+      background: var(--stage-bg);
+    }
+
+    .stage {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100svh;
+      overflow: hidden;
+      background: var(--stage-bg);
+      contain: layout style paint;
+    }
+
+    .still {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      background: var(--stage-bg);
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    #cv {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+      pointer-events: none;
+      will-change: opacity;
+    }
+
+    .shade {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 52%, rgba(30, 18, 10, 0.34) 100%);
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    /* ============================================================
+       HERO UI (RTL MIRRORED)
+       ============================================================ */
+    .hero-ui {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+      will-change: opacity, filter;
+    }
+
+    .hero-nav {
+      position: absolute;
+      right: calc(44 * var(--v));
+      left: calc(44 * var(--v));
+      top: calc(24 * var(--v));
+      height: calc(36 * var(--v));
+      display: flex;
+      align-items: center;
+      pointer-events: auto;
+    }
+
+    .hero-logo {
+      font-size: calc(34 * var(--v));
+      color: var(--cocoa);
+      white-space: nowrap;
+      flex-shrink: 0;
+      line-height: 1;
+      transition: opacity 0.2s ease;
+    }
+
+    .hero-logo:hover {
+      opacity: 0.78;
+    }
+
+    .hero-links {
+      display: flex;
+      align-items: center;
+      gap: calc(52 * var(--v));
+      margin-right: calc(80 * var(--v));
+    }
+
+    .hero-links a {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(17 * var(--v));
+      color: var(--cocoa);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: opacity 0.2s ease;
+      line-height: 1.1;
+    }
+
+    .hero-links a:hover {
+      opacity: 0.7;
+    }
+
+    .hero-intro {
+      position: absolute;
+      right: calc(45 * var(--v));
+      top: calc(108 * var(--v));
+      width: calc(440 * var(--v));
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: calc(23 * var(--v));
+      line-height: 1.52;
+      color: var(--ink);
+    }
+
+    .hero-card {
+      position: absolute;
+      left: calc(36 * var(--v));
+      top: calc(92 * var(--v));
+      width: calc(368 * var(--v));
+      padding: calc(22 * var(--v)) calc(26 * var(--v)) calc(24 * var(--v)) calc(44 * var(--v));
+      background: rgba(246, 238, 223, 0.94);
+      pointer-events: auto;
+    }
+
+    .hero-card h3 {
+      font-size: calc(40 * var(--v));
+      line-height: 1.12;
+      color: var(--cocoa);
+    }
+
+    .hero-card p {
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: calc(18.5 * var(--v));
+      line-height: 1.48;
+      color: var(--ink);
+      margin-top: calc(14 * var(--v));
+    }
+
+    .hero-card .meta {
+      border-top: 1px solid rgba(90, 52, 24, 0.35);
+      margin-top: calc(14 * var(--v));
+      padding-top: calc(12 * var(--v));
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(15 * var(--v));
+      color: var(--cocoa);
+      line-height: 1.2;
+    }
+
+    .hero-greet {
+      position: absolute;
+      right: calc(28 * var(--v));
+      bottom: calc(210 * var(--v));
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: calc(42 * var(--v));
+      line-height: 1.2;
+      color: var(--cream);
+      text-shadow: 0 2px 18px rgba(30, 18, 10, 0.32);
+    }
+
+    .hero-wordmark {
+      position: absolute;
+      right: calc(24 * var(--v));
+      bottom: calc(8 * var(--v));
+      font-size: calc(192 * var(--v));
+      color: var(--cream);
+      white-space: nowrap;
+      line-height: 1.02;
+      text-shadow: 0 4px 30px rgba(30, 18, 10, 0.28);
+    }
+
+    /* ============================================================
+       TEXT BEATS (RTL MIRRORED)
+       ============================================================ */
+    .beat {
+      position: absolute;
+      z-index: 5;
+      color: #FFFFFF;
+      text-shadow: 0 3px 26px rgba(25, 14, 6, 0.42);
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    .beat .ln {
+      display: block;
+      opacity: 0;
+      will-change: opacity, transform, filter;
+    }
+
+    .b1 {
+      right: calc(32 * var(--v));
+      top: calc(295 * var(--v));
+      font-size: calc(78 * var(--v));
+      line-height: 1.12;
+    }
+
+    .b2 {
+      left: calc(96 * var(--v));
+      right: auto;
+      top: calc(370 * var(--v));
+      font-size: calc(114 * var(--v));
+      line-height: 1.1;
+      text-align: left;
+      white-space: nowrap;
+    }
+
+    .b3 {
+      right: calc(32 * var(--v));
+      top: calc(408 * var(--v));
+      font-size: calc(62 * var(--v));
+      line-height: 1.16;
+      color: var(--butter);
+      text-shadow: 0 3px 26px rgba(25, 14, 6, 0.5);
+    }
+
+    .b4 {
+      right: calc(32 * var(--v));
+      top: calc(268 * var(--v));
+      font-size: calc(74 * var(--v));
+      line-height: 1.12;
+    }
+
+    .b4-stats {
+      display: flex;
+      align-items: flex-start;
+      gap: calc(46 * var(--v));
+      margin-top: calc(30 * var(--v));
+    }
+
+    .b4-stat {
+      display: flex;
+      flex-direction: column;
+      gap: calc(8 * var(--v));
+    }
+
+    .b4-stat .lbl {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: calc(14.5 * var(--v));
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.1;
+    }
+
+    .b4-stat .val {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: calc(42 * var(--v));
+      line-height: 1.05;
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    .b5 {
+      left: 0;
+      right: 0;
+      top: calc(135 * var(--v));
+      text-align: center;
+      font-size: calc(108 * var(--v));
+      line-height: 1.14;
+    }
+
+    /* ============================================================
+       SHARED SECTION UTILITIES & CONTENT-VISIBILITY
+       ============================================================ */
+    .below-fold {
+      content-visibility: auto;
+      contain-intrinsic-size: auto 600px;
+    }
+
+    .section-inner {
+      width: 100%;
+      max-width: 1680px;
+      margin: 0 auto;
+    }
+
+    .rv {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.85s cubic-bezier(0.2, 0.7, 0.2, 1),
+                  transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    .rv.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: calc(48 * var(--u));
+      padding: 0 calc(36 * var(--u));
+      border-radius: 999px;
+      background: var(--cocoa);
+      color: var(--cream);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(18 * var(--u));
+      white-space: nowrap;
+      border: 0;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .pill:hover {
+      background: var(--ink);
+    }
+
+    /* ============================================================
+       MENU SECTION
+       ============================================================ */
+    .menu {
+      background: var(--butter);
+      color: var(--ink);
+      position: relative;
+      z-index: 6;
+    }
+
+    .menu-inner {
+      padding: calc(48 * var(--u)) calc(66 * var(--u)) calc(38 * var(--u)) calc(50 * var(--u));
+      min-height: calc(640 * var(--u));
+    }
+
+    .menu-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: calc(40 * var(--u));
+    }
+
+    .menu-top h2 {
+      font-size: calc(84 * var(--u));
+      color: var(--cocoa);
+      line-height: 1.08;
+    }
+
+    .menu-top p {
+      width: calc(410 * var(--u));
+      margin-top: calc(18 * var(--u));
+      font-size: calc(18 * var(--u));
+      line-height: 1.6;
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: calc(612 * var(--u)) calc(619 * var(--u));
+      gap: calc(85 * var(--u));
+      margin: calc(30 * var(--u)) calc(6 * var(--u)) 0 0;
+    }
+
+    .col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .menu-item {
+      border-top: var(--rule-strong);
+      padding: calc(18 * var(--u)) 0 calc(16 * var(--u));
+      display: grid;
+      grid-template-columns: 1fr auto;
+      column-gap: calc(24 * var(--u));
+      row-gap: calc(8 * var(--u));
+      align-content: start;
+    }
+
+    .col-l .menu-item {
+      min-height: calc(104 * var(--u));
+    }
+
+    .col-r .menu-item {
+      min-height: calc(108 * var(--u));
+    }
+
+    .menu-item h4 {
+      font-size: calc(30 * var(--u));
+      color: var(--cocoa);
+      line-height: 1.1;
+    }
+
+    .menu-item .price {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(25 * var(--u));
+      color: var(--cocoa);
+      line-height: 1.1;
+      text-align: left;
+    }
+
+    .menu-item p {
+      grid-column: 1 / -1;
+      font-size: calc(17.5 * var(--u));
+      line-height: 1.5;
+      max-width: calc(460 * var(--u));
+      color: var(--ink);
+    }
+
+    .menu-cta {
+      margin-top: calc(30 * var(--u));
+      align-self: flex-start;
+    }
+
+    /* ============================================================
+       FEATURE SECTION ("SLOW DOUGH" — RTL MIRRORED)
+       ============================================================ */
+    .feature {
+      background: var(--deep);
+      position: relative;
+      z-index: 6;
+      overflow: hidden;
+      contain-intrinsic-size: auto 480px;
+    }
+
+    .feature-inner {
+      position: relative;
+      min-height: calc(484 * var(--u));
+    }
+
+    .feature-media {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: calc(830 * var(--u));
+      height: 100%;
+      background: #3b1c0e;
+      overflow: hidden;
+    }
+
+    .feature-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 46%;
+    }
+
+    .feature-card {
+      position: absolute;
+      right: calc(34 * var(--u));
+      top: calc(22 * var(--u));
+      width: calc(640 * var(--u));
+      min-height: calc(432 * var(--u));
+      background: var(--card);
+      padding: calc(32 * var(--u)) calc(46 * var(--u)) calc(28 * var(--u));
+      display: flex;
+      flex-direction: column;
+    }
+
+    .feature-eyebrow {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(16 * var(--u));
+      color: var(--cocoa);
+      line-height: 1.1;
+    }
+
+    .feature-card h2 {
+      font-size: calc(66 * var(--u));
+      color: var(--cocoa);
+      margin-top: calc(14 * var(--u));
+      line-height: 1.1;
+    }
+
+    .feature-card p {
+      font-size: calc(17.5 * var(--u));
+      line-height: 1.65;
+      color: var(--ink);
+      margin-top: calc(18 * var(--u));
+    }
+
+    .feature-stats {
+      border-top: var(--rule);
+      margin-top: auto;
+      padding-top: calc(22 * var(--u));
+      display: flex;
+      align-items: stretch;
+      gap: calc(36 * var(--u));
+    }
+
+    .f-stat {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    .f-stat-1 {
+      flex: 0 0 calc(162 * var(--u));
+      border-left: var(--rule);
+      padding-left: calc(16 * var(--u));
+    }
+
+    .f-stat-2 {
+      flex: 0 0 calc(186 * var(--u));
+      border-left: var(--rule);
+      padding-left: calc(16 * var(--u));
+    }
+
+    .f-stat-3 {
+      flex: 1;
+    }
+
+    .f-stat .val {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: calc(36 * var(--u));
+      line-height: 1.05;
+      color: var(--cocoa);
+      white-space: nowrap;
+    }
+
+    .f-stat .lbl {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(14 * var(--u));
+      color: var(--cocoa);
+      margin-top: calc(8 * var(--u));
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    /* ============================================================
+       VISIT SECTION
+       ============================================================ */
+    .visit {
+      background: var(--sky);
+      color: var(--ink);
+      position: relative;
+      z-index: 6;
+      contain-intrinsic-size: auto 440px;
+    }
+
+    .visit-inner {
+      padding: calc(32 * var(--u)) calc(60 * var(--u)) calc(36 * var(--u)) calc(40 * var(--u));
+      display: grid;
+      grid-template-columns: calc(616 * var(--u)) calc(648 * var(--u));
+      gap: calc(76 * var(--u));
+      align-items: start;
+    }
+
+    .visit-left h2 {
+      font-size: calc(72 * var(--u));
+      color: var(--cocoa);
+      margin-top: calc(6 * var(--u));
+      line-height: 1.1;
+    }
+
+    .visit-info {
+      border-top: var(--rule);
+      margin-top: calc(28 * var(--u));
+      padding-top: calc(20 * var(--u));
+      display: flex;
+      align-items: stretch;
+      gap: calc(40 * var(--u));
+    }
+
+    .visit-col-1 {
+      flex: 0 0 calc(290 * var(--u));
+      border-left: var(--rule);
+      padding-left: calc(24 * var(--u));
+    }
+
+    .visit-col-2 {
+      flex: 1;
+    }
+
+    .visit-info h5 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(18 * var(--u));
+      color: var(--cocoa);
+      line-height: 1.1;
+      margin-bottom: calc(10 * var(--u));
+    }
+
+    .visit-info p {
+      font-size: calc(18.5 * var(--u));
+      line-height: 1.55;
+      color: var(--ink);
+    }
+
+    .visit-cta {
+      margin-top: calc(34 * var(--u));
+    }
+
+    .visit-media {
+      width: 100%;
+      height: calc(385 * var(--u));
+      background: #b9cadc;
+      overflow: hidden;
+    }
+
+    .visit-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .foot {
+      background: var(--ink);
+      color: var(--cream);
+      position: relative;
+      z-index: 6;
+      overflow: hidden;
+      contain-intrinsic-size: auto 340px;
+    }
+
+    .foot-inner {
+      padding: calc(40 * var(--u)) calc(62 * var(--u)) 0;
+    }
+
+    .foot-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: calc(40 * var(--u));
+    }
+
+    .foot-tagline {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(36 * var(--u));
+      line-height: 1.15;
+      color: var(--cream);
+      white-space: nowrap;
+    }
+
+    .foot-links {
+      display: grid;
+      grid-template-columns: calc(190 * var(--u)) calc(180 * var(--u)) calc(130 * var(--u));
+    }
+
+    .foot-col h5 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: calc(17 * var(--u));
+      color: var(--cream);
+      margin-bottom: calc(12 * var(--u));
+      line-height: 1.1;
+    }
+
+    .foot-col a {
+      display: block;
+      font-family: var(--font-body);
+      font-weight: 500;
+      font-size: calc(16.5 * var(--u));
+      line-height: 1.7;
+      color: var(--cream);
+      opacity: 0.92;
+      transition: opacity 0.2s ease;
+    }
+
+    .foot-col a:hover {
+      opacity: 0.65;
+    }
+
+    .foot-wordmark {
+      font-size: calc(188 * var(--u));
+      color: var(--butter);
+      white-space: nowrap;
+      line-height: 1.02;
+      margin: calc(18 * var(--u)) calc(-4 * var(--u)) 0 0;
+      padding-bottom: calc(28 * var(--u));
+      user-select: none;
+    }
+
+    /* ============================================================
+       SMALL SCREENS (<= 820px or portrait <= 1100px)
+       ============================================================ */
+    @media (max-width: 820px), (orientation: portrait) and (max-width: 1100px) {
+      :root {
+        --v: calc(100vw / 390);
+        --u: calc(100vw / 390);
+      }
+
+      #film {
+        height: calc(100vh + 380vh);
+      }
+
+      .hero-nav {
+        right: calc(18 * var(--v));
+        left: calc(18 * var(--v));
+        top: calc(16 * var(--v));
+        height: auto;
+        justify-content: space-between;
+      }
+
+      .hero-logo {
+        font-size: calc(24 * var(--v));
+      }
+
+      .hero-links {
+        margin-right: auto;
+        gap: calc(16 * var(--v));
+      }
+
+      .hero-links a {
+        font-size: max(12px, calc(12.5 * var(--v)));
+      }
+
+      .hero-intro {
+        right: calc(18 * var(--v));
+        top: calc(68 * var(--v));
+        width: calc(336 * var(--v));
+        font-size: max(13.5px, calc(14.5 * var(--v)));
+        line-height: 1.55;
+      }
+
+      .hero-card {
+        right: calc(18 * var(--v));
+        left: auto;
+        top: calc(158 * var(--v));
+        width: calc(248 * var(--v));
+        padding: calc(14 * var(--v)) calc(16 * var(--v));
+      }
+
+      .hero-card h3 {
+        font-size: calc(26 * var(--v));
+      }
+
+      .hero-card p {
+        font-size: calc(13 * var(--v));
+        margin-top: calc(8 * var(--v));
+      }
+
+      .hero-card .meta {
+        font-size: max(11px, calc(11.5 * var(--v)));
+        margin-top: calc(10 * var(--v));
+        padding-top: calc(10 * var(--v));
+      }
+
+      .hero-greet {
+        right: calc(18 * var(--v));
+        bottom: calc(102 * var(--v));
+        font-size: calc(24 * var(--v));
+      }
+
+      .hero-wordmark {
+        right: calc(16 * var(--v));
+        bottom: calc(20 * var(--v));
+        font-size: 16.5vw;
+      }
+
+      .b1 {
+        right: calc(16 * var(--v));
+        top: 32vh;
+        font-size: calc(46 * var(--v));
+      }
+
+      .b2 {
+        left: calc(16 * var(--v));
+        right: auto;
+        top: 40vh;
+        font-size: calc(60 * var(--v));
+      }
+
+      .b3 {
+        right: calc(16 * var(--v));
+        top: 50vh;
+        font-size: calc(32 * var(--v));
+      }
+
+      .b4 {
+        right: calc(16 * var(--v));
+        top: 28vh;
+        font-size: calc(44 * var(--v));
+      }
+
+      .b4-stats {
+        gap: calc(22 * var(--v));
+        margin-top: calc(20 * var(--v));
+      }
+
+      .b4-stat .lbl {
+        font-size: max(11px, calc(12 * var(--v)));
+      }
+
+      .b4-stat .val {
+        font-size: calc(28 * var(--v));
+      }
+
+      .b5 {
+        top: 18vh;
+        font-size: calc(48 * var(--v));
+        padding: 0 calc(14 * var(--v));
+      }
+
+      .pill {
+        height: clamp(44px, calc(32 * var(--u)), 60px);
+        padding: 0 calc(28 * var(--u));
+        font-size: max(14px, calc(15 * var(--u)));
+      }
+
+      .menu-inner {
+        padding: calc(36 * var(--u)) calc(18 * var(--u));
+        min-height: auto;
+      }
+
+      .menu-top {
+        flex-direction: column;
+        gap: calc(14 * var(--u));
+      }
+
+      .menu-top h2 {
+        font-size: calc(52 * var(--u));
+      }
+
+      .menu-top p {
+        width: 100%;
+        margin-top: 0;
+        font-size: max(14px, calc(15 * var(--u)));
+      }
+
+      .menu-grid {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        margin: calc(22 * var(--u)) 0 0;
+      }
+
+      .col {
+        display: contents;
+      }
+
+      .menu-item {
+        min-height: 0 !important;
+        padding: calc(14 * var(--u)) 0;
+      }
+
+      .menu-item h4 {
+        font-size: calc(22 * var(--u));
+      }
+
+      .menu-item .price {
+        font-size: calc(19 * var(--u));
+      }
+
+      .menu-item p {
+        font-size: max(13.5px, calc(14 * var(--u)));
+        max-width: none;
+      }
+
+      .menu-cta {
+        order: 1;
+        margin-top: calc(26 * var(--u));
+      }
+
+      .feature-inner {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .feature-media {
+        position: relative;
+        width: 100%;
+        height: calc(240 * var(--u));
+      }
+
+      .feature-card {
+        position: relative;
+        right: auto;
+        top: auto;
+        width: auto;
+        min-height: auto;
+        margin: calc(-30 * var(--u)) calc(14 * var(--u)) calc(18 * var(--u));
+        padding: calc(22 * var(--u)) calc(20 * var(--u));
+      }
+
+      .feature-eyebrow {
+        font-size: max(12px, calc(13 * var(--u)));
+      }
+
+      .feature-card h2 {
+        font-size: calc(46 * var(--u));
+        margin-top: calc(10 * var(--u));
+      }
+
+      .feature-card p {
+        font-size: max(14px, calc(14.5 * var(--u)));
+        margin-top: calc(14 * var(--u));
+      }
+
+      .feature-stats {
+        gap: calc(14 * var(--u));
+        margin-top: calc(20 * var(--u));
+        padding-top: calc(16 * var(--u));
+      }
+
+      .f-stat-1,
+      .f-stat-2 {
+        flex: 1 1 0;
+        padding-left: calc(10 * var(--u));
+      }
+
+      .f-stat-3 {
+        flex: 1 1 0;
+      }
+
+      .f-stat .val {
+        font-size: calc(24 * var(--u));
+      }
+
+      .f-stat .lbl {
+        font-size: max(10px, calc(10.5 * var(--u)));
+        margin-top: calc(6 * var(--u));
+        white-space: normal;
+      }
+
+      .visit-inner {
+        grid-template-columns: 1fr;
+        gap: calc(26 * var(--u));
+        padding: calc(36 * var(--u)) calc(18 * var(--u));
+      }
+
+      .visit-left h2 {
+        font-size: calc(50 * var(--u));
+        margin-top: 0;
+      }
+
+      .visit-info {
+        gap: calc(18 * var(--u));
+        margin-top: calc(20 * var(--u));
+        padding-top: calc(16 * var(--u));
+      }
+
+      .visit-col-1 {
+        flex: 1 1 0;
+        padding-left: calc(12 * var(--u));
+      }
+
+      .visit-col-2 {
+        flex: 1 1 0;
+      }
+
+      .visit-info h5 {
+        font-size: max(13px, calc(14 * var(--u)));
+        margin-bottom: calc(6 * var(--u));
+      }
+
+      .visit-info p {
+        font-size: max(13px, calc(14 * var(--u)));
+      }
+
+      .visit-cta {
+        margin-top: calc(24 * var(--u));
+      }
+
+      .visit-media {
+        height: calc(220 * var(--u));
+      }
+
+      .foot-inner {
+        padding: calc(32 * var(--u)) calc(18 * var(--u)) 0;
+      }
+
+      .foot-top {
+        flex-direction: column;
+        gap: calc(24 * var(--u));
+      }
+
+      .foot-tagline {
+        font-size: calc(28 * var(--u));
+      }
+
+      .foot-links {
+        width: 100%;
+        grid-template-columns: repeat(3, 1fr);
+        gap: calc(12 * var(--u));
+      }
+
+      .foot-col h5 {
+        font-size: max(12px, calc(13 * var(--u)));
+      }
+
+      .foot-col a {
+        font-size: max(13px, calc(14 * var(--u)));
+      }
+
+      .foot-wordmark {
+        font-size: 16.5vw;
+        margin: calc(22 * var(--u)) 0 0;
+        padding-bottom: calc(20 * var(--u));
+      }
+    }
+
+    /* ============================================================
+       REDUCED MOTION
+       ============================================================ */
+    @media (prefers-reduced-motion: reduce) {
+      #film {
+        height: 100vh;
+        height: 100svh;
+      }
+
+      .beat,
+      #cv {
+        display: none !important;
+      }
+
+      .rv {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- SCROLL FILM & HERO -->
+    <section id="film" aria-label="فیلم صبحگاهی مزون لوَن">
+      <div class="stage">
+        <img
+          id="still"
+          class="still"
+          src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261216_070327_a440d569-421d-4d66-9f86-f1d23a33a8c0.png&w=1920&q=82"
+          alt="بام‌های روی‌اندود پاریس در طلوع آفتاب با برج ایفل زیر آسمانی پاستلی"
+          crossorigin="anonymous"
+          referrerpolicy="no-referrer"
+          fetchpriority="high"
+          decoding="sync"
+        />
+        <canvas id="cv" aria-hidden="true"></canvas>
+        <div class="shade" aria-hidden="true"></div>
+
+        <div class="hero-ui" id="heroUi">
+          <nav class="hero-nav" aria-label="منوی اصلی">
+            <a class="hero-logo d" href="#film">مزون لوَن</a>
+            <div class="hero-links">
+              <a href="#menu">منو</a>
+              <a href="#bakery">نانوایی ما</a>
+              <a href="#visit">نشانی</a>
+            </div>
+          </nav>
+
+          <p class="hero-intro enter">
+            نانوایی پاریسی برای نان، شیرینی لایه‌ای و صبح‌های دل‌نشین. تخمیر طبیعی، پخت تازه هر روز در قلب شهر.
+          </p>
+
+          <div class="hero-card enter">
+            <h3 class="d">کروسان<br />صبحگاهی · <span class="num">۳٫۲۰</span></h3>
+            <p>امضای ما: کره‌ای، سبک و سرشار از لایه‌های ترد.</p>
+            <div class="meta">شیرینی لایه‌ای · همراه با قهوه</div>
+          </div>
+
+          <div class="hero-greet enter">صبح بخیر،</div>
+          <h1 class="hero-wordmark d enter">مزون لوَن</h1>
+        </div>
+
+        <!-- Beat 1 -->
+        <div class="beat b1 d" data-tin="1.97" data-tout="3.20" data-stagger="0.067" aria-hidden="true">
+          <span class="ln">شهر</span>
+          <span class="ln">هنوز خواب است،</span>
+          <span class="ln">و ما بیداریم.</span>
+        </div>
+
+        <!-- Beat 2 -->
+        <div class="beat b2 d" data-tin="3.47" data-tout="4.27" data-stagger="0" aria-hidden="true">
+          <span class="ln">ما می‌ورزیم.</span>
+        </div>
+
+        <!-- Beat 3 -->
+        <div class="beat b3 d" data-tin="4.80" data-tout="5.30" data-stagger="0.03" aria-hidden="true">
+          <span class="ln">صندلی کنار پنجره را بگیر.</span>
+          <span class="ln">بمان تا آخرین</span>
+          <span class="ln">تکه تمام شود.</span>
+        </div>
+
+        <!-- Beat 4 -->
+        <div class="beat b4 d" data-tin="5.75" data-tout="6.60" data-stagger="0.03" aria-hidden="true">
+          <span class="ln">فرم‌دهی‌شده</span>
+          <span class="ln">درست همان لحظه</span>
+          <span class="ln">که بیدار می‌شوی.</span>
+          <div class="b4-stats">
+            <div class="b4-stat ln">
+              <span class="lbl">ورآمدن</span>
+              <span class="val num">۷۲ ساعت</span>
+            </div>
+            <div class="b4-stat ln">
+              <span class="lbl">دمای فر</span>
+              <span class="val num"><span class="ltr">۲۱۲ °C</span></span>
+            </div>
+            <div class="b4-stat ln">
+              <span class="lbl">لایه‌ها</span>
+              <span class="val num">۲۷</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beat 5 -->
+        <div class="beat b5 d" data-tin="6.83" data-tout="999" data-stagger="0" aria-hidden="true">
+          <span class="ln">این همان لقمه‌ای است</span>
+          <span class="ln">که برایش بیدار شدیم.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu" class="menu below-fold">
+      <div class="section-inner menu-inner">
+        <div class="menu-top">
+          <h2 class="d rv">ساعت هفت داغ.<br />ظهر تمام.</h2>
+          <p class="rv">
+            گزیده‌ای روزانه از شیرینی‌ها و نان‌های اصیل پاریسی، پخته‌شده در دسته‌های کوچک با کره فرانسوی، مواد فصلی و تخمیر طبیعی و آرام.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <div class="col col-l">
+            <div class="menu-item rv">
+              <h4 class="d">کروسان</h4>
+              <span class="price num">۳٫۲۰</span>
+              <p>کره‌ای، ترد، لایه‌لایه و بسیار معطر.</p>
+            </div>
+            <div class="menu-item rv">
+              <h4 class="d">پَن او شوکولا</h4>
+              <span class="price num">۳٫۶۰</span>
+              <p>خمیر هزارلای کره‌ای با مغزی شکلات تلخ غنی.</p>
+            </div>
+            <div class="menu-item rv">
+              <h4 class="d">باگت</h4>
+              <span class="price num">۲٫۸۰</span>
+              <p>باگت اصیل پاریسی با پوسته‌ای ترد<br />و بافتی خامه‌ای و متخلخل.</p>
+            </div>
+            <a class="pill menu-cta rv" href="#bakery">مشاهده پخت‌ها</a>
+          </div>
+
+          <div class="col col-r">
+            <div class="menu-item rv">
+              <h4 class="d">کویینی امان</h4>
+              <span class="price num">۴٫۵۰</span>
+              <p>کاراملی، ترد و لطیف با لایه‌های کره و ردی ملایم از نمک دریا.</p>
+            </div>
+            <div class="menu-item rv">
+              <h4 class="d">کانله</h4>
+              <span class="price num">۳٫۰۰</span>
+              <p>کلاسیک بوردو: پوسته‌ای کاراملی و مغزی نرم و کاستاردی.</p>
+            </div>
+            <div class="menu-item rv">
+              <h4 class="d">کافه کرم</h4>
+              <span class="price num">۳٫۸۰</span>
+              <p>اسپرسوی غنی با شیر بخار‌داده و فومی سبک و مخملی.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURE: SLOW DOUGH -->
+    <section id="bakery" class="feature below-fold">
+      <div class="section-inner feature-inner">
+        <div class="feature-media">
+          <img
+            src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261216_070342_04dfb40b-2795-4d22-acd5-f20b4a17b9de.png&w=1200&q=82"
+            alt="نمای نزدیک از کروسان تازه بریده با لایه‌های طلایی لانه‌زنبوری"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <div class="feature-card rv">
+          <div class="feature-eyebrow">خمیر امضای ما</div>
+          <h2 class="d">خمیر آرام.<br />شهر بیدار.</h2>
+          <p>
+            تخمیری طولانی و طبیعی برای طعمی عمیق‌تر، بافتی سبک‌تر و نانی بهتر.
+            این زمان، دما و دست‌های سحرخیزی است که جادویش را می‌سازد.
+          </p>
+          <div class="feature-stats">
+            <div class="f-stat f-stat-1">
+              <span class="val num">۷۲ ساعت</span>
+              <span class="lbl">تخمیر طبیعی</span>
+            </div>
+            <div class="f-stat f-stat-2">
+              <span class="val num"><span class="ltr">۲۱۲ °C</span></span>
+              <span class="lbl">دمای پخت</span>
+            </div>
+            <div class="f-stat f-stat-3">
+              <span class="val num"><span class="ltr">۵:۰۰</span></span>
+              <span class="lbl">روشن‌شدن فرها</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT -->
+    <section id="visit" class="visit below-fold">
+      <div class="section-inner visit-inner">
+        <div class="visit-left">
+          <h2 class="d rv">گرسنه بیایید.<br />گرم برگردید.</h2>
+
+          <div class="visit-info rv">
+            <div class="visit-col-1">
+              <h5>نانوایی ما</h5>
+              <p>پاساژ دِ فورنه، پلاک ۹<br />۷۵۰۱۱ پاریس، فرانسه</p>
+            </div>
+            <div class="visit-col-2">
+              <h5>ساعت کاری</h5>
+              <p>سه‌شنبه تا یکشنبه <span class="ltr num">۷:۰۰ – ۱۸:۰۰</span><br />دوشنبه تعطیل</p>
+            </div>
+          </div>
+
+          <a
+            class="pill visit-cta rv"
+            href="https://www.google.com/maps/search/?api=1&query=9+Passage+des+Fourn%C3%A9es+75011+Paris+France"
+            target="_blank"
+            rel="noopener noreferrer"
+          >مسیریابی</a>
+        </div>
+
+        <div class="visit-media rv">
+          <img
+            src="https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261216_070333_b79da4aa-c9e2-4828-8d96-78a5784b8f02.png&w=1200&q=82"
+            alt="فضای داخلی نانوایی مزون لوَن با نشیمن کنار پنجره، پیشخوان مرمری و قفسه نان"
+            referrerpolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="foot below-fold">
+    <div class="section-inner foot-inner">
+      <div class="foot-top">
+        <div class="foot-tagline rv">فرها ساعت پنج روشن می‌شوند.</div>
+        <div class="foot-links rv">
+          <div class="foot-col">
+            <h5>گشت‌وگذار</h5>
+            <a href="#menu">منو</a>
+            <a href="#bakery">نانوایی ما</a>
+            <a href="#film">داستان ما</a>
+          </div>
+          <div class="foot-col">
+            <h5>نشانی</h5>
+            <a href="https://www.google.com/maps/search/?api=1&query=9+Passage+des+Fourn%C3%A9es+75011+Paris+France" target="_blank" rel="noopener noreferrer">مسیریابی</a>
+            <a href="#visit">ساعت کاری</a>
+            <a href="mailto:bonjour@maisonlevain.fr">تماس</a>
+          </div>
+          <div class="foot-col">
+            <h5>همراهی</h5>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">اینستاگرام</a>
+            <a href="#visit">خبرنامه</a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-wordmark d rv" aria-hidden="true">مزون لوَن</div>
+    </div>
+  </footer>
+
+  <script id="lenis-script" src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var REDUCED = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var IS_MOBILE = window.innerWidth <= 820;
+
+      var CDN = 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/';
+      function imgUrl(file, w) {
+        return 'https://images.higgs.ai/?default=1&output=webp&url=' + encodeURIComponent(CDN + file) + '&w=' + w + '&q=82';
+      }
+
+      var ASSETS = {
+        shop:  imgUrl('hf_20261216_070433_d44be296-bb60-4963-9717-322e9ae9c174.png', IS_MOBILE ? 960 : 1440),
+        macro: imgUrl('hf_20261216_070342_04dfb40b-2795-4d22-acd5-f20b4a17b9de.png', IS_MOBILE ? 960 : 1440),
+        clipA: CDN + 'hf_20261216_070548_3c087914-d487-4108-8b15-658b5e24a856.mp4',
+        clipB: CDN + 'hf_20261216_070551_0752598b-fc9d-4f76-a667-813e73c2f9f7.mp4'
+      };
+
+      var TOTAL_FRAMES = 212;
+      var REEL_DURATION = 7.9;
+      var ANCHORS = [
+        [0, 0],
+        [0.4, 3],
+        [1.3, 34],
+        [2.0, 66],
+        [4.27, 105.5],
+        [5.45, 156],
+        [6.8, 184],
+        [7.9, 211]
+      ];
+
+      function clamp(v, lo, hi) {
+        return v < lo ? lo : v > hi ? hi : v;
+      }
+
+      function reelToFrame(t) {
+        if (t <= ANCHORS[0][0]) return ANCHORS[0][1];
+        for (var i = 0; i < ANCHORS.length - 1; i++) {
+          var t0 = ANCHORS[i][0], f0 = ANCHORS[i][1];
+          var t1 = ANCHORS[i + 1][0], f1 = ANCHORS[i + 1][1];
+          if (t <= t1) {
+            var u = (t - t0) / (t1 - t0);
+            var smooth = u * u * (3 - 2 * u);
+            return f0 + (f1 - f0) * (0.6 * u + 0.4 * smooth);
+          }
+        }
+        return ANCHORS[ANCHORS.length - 1][1];
+      }
+
+      /* --------------------------------------------------------
+         REDUCED MOTION EXIT
+         -------------------------------------------------------- */
+      if (REDUCED) {
+        var rvs = document.querySelectorAll('.rv');
+        for (var r = 0; r < rvs.length; r++) rvs[r].classList.add('in');
+        document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+          a.addEventListener('click', function (e) {
+            var id = a.getAttribute('href');
+            var target = id && id.length > 1 ? document.querySelector(id) : null;
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({ behavior: 'auto' });
+            }
+          });
+        });
+        return;
+      }
+
+      /* --------------------------------------------------------
+         HERO LOAD ENTRANCE (WAAPI)
+         -------------------------------------------------------- */
+      var enterEls = document.querySelectorAll('.enter');
+      for (var ei = 0; ei < enterEls.length; ei++) {
+        var eel = enterEls[ei];
+        if (typeof eel.animate === 'function') {
+          eel.animate(
+            [
+              { opacity: 0, transform: 'translateY(16px)', filter: 'blur(6px)' },
+              { opacity: 1, transform: 'translateY(0)', filter: 'blur(0px)' }
+            ],
+            {
+              duration: 900,
+              delay: 100 + ei * 80,
+              easing: 'cubic-bezier(.2,.7,.2,1)',
+              fill: 'backwards'
+            }
+          );
+        }
+      }
+
+      /* --------------------------------------------------------
+         SCROLL REVEAL (.rv) WITH SIBLING STAGGER
+         -------------------------------------------------------- */
+      var rvEls = document.querySelectorAll('.rv');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          var byParent = new Map();
+          for (var i = 0; i < entries.length; i++) {
+            var entry = entries[i];
+            if (!entry.isIntersecting) continue;
+            var el = entry.target;
+            io.unobserve(el);
+            var parent = el.parentElement;
+            if (!byParent.has(parent)) byParent.set(parent, []);
+            byParent.get(parent).push(el);
+          }
+          byParent.forEach(function (list) {
+            for (var k = 0; k < list.length; k++) {
+              list[k].style.transitionDelay = (k * 0.07).toFixed(2) + 's';
+              list[k].classList.add('in');
+            }
+          });
+        }, { rootMargin: '0px 0px -6% 0px' });
+
+        for (var j = 0; j < rvEls.length; j++) io.observe(rvEls[j]);
+      } else {
+        for (var k = 0; k < rvEls.length; k++) rvEls[k].classList.add('in');
+      }
+
+      /* --------------------------------------------------------
+         LENIS SMOOTH SCROLL (attached cleanly on script load)
+         -------------------------------------------------------- */
+      var lenis = null;
+      function initLenis() {
+        if (typeof window.Lenis === 'function' && !lenis) {
+          lenis = new window.Lenis({
+            duration: 1.2,
+            easing: function (t) {
+              return Math.min(1, 1.001 - Math.pow(2, -10 * t));
+            }
+          });
+        }
+      }
+      initLenis();
+      var lenisScript = document.getElementById('lenis-script');
+      if (lenisScript) lenisScript.addEventListener('load', initLenis, { once: true });
+
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          var id = a.getAttribute('href');
+          if (!id || id.length < 2) return;
+          var target = document.querySelector(id);
+          if (!target) return;
+          e.preventDefault();
+          if (lenis) {
+            lenis.scrollTo(target, { duration: 1.6 });
+          } else {
+            target.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      /* --------------------------------------------------------
+         FILM ELEMENTS, CACHED METRICS & CANVAS SETUP
+         -------------------------------------------------------- */
+      var filmEl = document.getElementById('film');
+      var heroUi = document.getElementById('heroUi');
+      var stillEl = document.getElementById('still');
+      var canvas = document.getElementById('cv');
+      var ctx = canvas.getContext('2d', { alpha: false });
+      var cvW = 0, cvH = 0, maxScroll = 1;
+      var needsRedraw = true;
+
+      function measure() {
+        var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+        var w = window.innerWidth;
+        var h = window.innerHeight;
+        cvW = Math.max(1, Math.round(w * dpr));
+        cvH = Math.max(1, Math.round(h * dpr));
+        if (canvas.width !== cvW || canvas.height !== cvH) {
+          canvas.width = cvW;
+          canvas.height = cvH;
+        }
+        maxScroll = Math.max(1, filmEl.offsetHeight - h);
+        needsRedraw = true;
+      }
+
+      var resizeTimer = 0;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(measure, 120);
+      }, { passive: true });
+
+      /* --------------------------------------------------------
+         KEY STILLS — reuse #still for frame 0 (no duplicate download)
+         -------------------------------------------------------- */
+      var keyStills = [
+        { frame: 0,   img: stillEl,      ready: stillEl.complete && stillEl.naturalWidth > 0 },
+        { frame: 105, img: new Image(),  ready: false },
+        { frame: 211, img: new Image(),  ready: false }
+      ];
+
+      if (!keyStills[0].ready) {
+        stillEl.addEventListener('load', function () {
+          keyStills[0].ready = true;
+          needsRedraw = true;
+        }, { once: true });
+      }
+
+      function loadFallbackStills() {
+        [ASSETS.shop, ASSETS.macro].forEach(function (url, i) {
+          var entry = keyStills[i + 1];
+          entry.img.crossOrigin = 'anonymous';
+          entry.img.referrerPolicy = 'no-referrer';
+          entry.img.decoding = 'async';
+          entry.img.onload = function () {
+            entry.ready = true;
+            needsRedraw = true;
+          };
+          entry.img.src = url;
+        });
+      }
+
+      /* --------------------------------------------------------
+         LRU IMAGEBITMAP CACHE (48 frames, 6 look-ahead)
+         -------------------------------------------------------- */
+      var frameBlobs = new Array(TOTAL_FRAMES);
+      var bitmapCache = new Map();
+      var decodingSet = new Set();
+      var LRU_MAX = IS_MOBILE ? 36 : 48;
+      var LOOK_AHEAD = 6;
+      var hasDecodedAny = false;
+      var canvasShown = false;
+      var lastDrawnF = -100;
+      var scrollDir = 1;
+      var lastF = 0;
+
+      function touchLRU(idx, bmp) {
+        if (bitmapCache.has(idx)) bitmapCache.delete(idx);
+        bitmapCache.set(idx, bmp);
+        while (bitmapCache.size > LRU_MAX) {
+          var oldestKey = bitmapCache.keys().next().value;
+          var oldBmp = bitmapCache.get(oldestKey);
+          bitmapCache.delete(oldestKey);
+          if (oldBmp && typeof oldBmp.close === 'function') oldBmp.close();
+        }
+      }
+
+      function requestBitmap(idx) {
+        if (idx < 0 || idx >= TOTAL_FRAMES) return;
+        if (bitmapCache.has(idx) || decodingSet.has(idx)) return;
+        var blob = frameBlobs[idx];
+        if (!blob || typeof createImageBitmap !== 'function') return;
+
+        decodingSet.add(idx);
+        createImageBitmap(blob).then(function (bmp) {
+          decodingSet.delete(idx);
+          touchLRU(idx, bmp);
+          if (Math.abs(idx - lastF) <= 10) needsRedraw = true;
+        }).catch(function () {
+          decodingSet.delete(idx);
+        });
+      }
+
+      function getBestDrawable(idx) {
+        var c = clamp(idx, 0, TOTAL_FRAMES - 1);
+        if (bitmapCache.has(c)) {
+          var exact = bitmapCache.get(c);
+          touchLRU(c, exact);
+          return exact;
+        }
+        for (var d = 1; d <= 8; d++) {
+          if (c - d >= 0 && bitmapCache.has(c - d)) return bitmapCache.get(c - d);
+          if (c + d < TOTAL_FRAMES && bitmapCache.has(c + d)) return bitmapCache.get(c + d);
+        }
+        var bestStill = null;
+        var bestDist = Infinity;
+        for (var i = 0; i < keyStills.length; i++) {
+          var ks = keyStills[i];
+          if (!ks.ready) continue;
+          var dist = Math.abs(c - ks.frame);
+          if (dist < bestDist) {
+            bestDist = dist;
+            bestStill = ks.img;
+          }
+        }
+        return bestStill;
+      }
+
+      function drawCover(drawable, alpha) {
+        var iw = drawable.width || drawable.naturalWidth;
+        var ih = drawable.height || drawable.naturalHeight;
+        if (!iw || !ih) return;
+        var s = Math.max(cvW / iw, cvH / ih);
+        var dw = iw * s;
+        var dh = ih * s;
+        ctx.globalAlpha = alpha;
+        ctx.drawImage(drawable, (cvW - dw) * 0.5, (cvH - dh) * 0.5, dw, dh);
+      }
+
+      function renderFrame(f) {
+        var f0 = Math.floor(clamp(f, 0, TOTAL_FRAMES - 1));
+        var f1 = f0 < TOTAL_FRAMES - 1 ? f0 + 1 : f0;
+        var frac = clamp(f - f0, 0, 1);
+
+        requestBitmap(f0);
+        requestBitmap(f1);
+        for (var a = 1; a <= LOOK_AHEAD; a++) {
+          requestBitmap(f0 + a * scrollDir);
+        }
+
+        var d0 = getBestDrawable(f0);
+        if (!d0) return;
+
+        drawCover(d0, 1);
+        if (frac > 0.006 && f1 !== f0) {
+          var d1 = getBestDrawable(f1);
+          if (d1 && d1 !== d0) drawCover(d1, frac);
+        }
+        ctx.globalAlpha = 1;
+
+        if (!canvasShown && (hasDecodedAny || d0 !== stillEl)) {
+          canvasShown = true;
+          canvas.style.opacity = '1';
+        }
+      }
+
+      /* --------------------------------------------------------
+         MP4BOX + WEBCODECS WORKER (adaptive resolution + q=0.82)
+         -------------------------------------------------------- */
+      var DECODE_W = IS_MOBILE ? 960 : 1280;
+      var DECODE_H = IS_MOBILE ? 540 : 720;
+
+      var workerCode = [
+        "importScripts('https://unpkg.com/mp4box@0.5.2/dist/mp4box.all.min.js');",
+        "self.onmessage = async function (e) {",
+        "  var url = e.data.url, offset = e.data.offset || 0;",
+        "  var W = e.data.w || 1280, H = e.data.h || 720;",
+        "  if (typeof VideoDecoder !== 'function' || typeof OffscreenCanvas !== 'function' || typeof EncodedVideoChunk !== 'function') {",
+        "    self.postMessage({ done: true, skipped: true }); return;",
+        "  }",
+        "  try {",
+        "    var res = await fetch(url);",
+        "    if (!res.ok) throw new Error('HTTP ' + res.status);",
+        "    var ab = await res.arrayBuffer();",
+        "    ab.fileStart = 0;",
+        "    var mp4 = MP4Box.createFile();",
+        "    var canvas = new OffscreenCanvas(W, H);",
+        "    var ctx = canvas.getContext('2d', { alpha: false });",
+        "    var decoder = null, failed = false, pendingBlobs = 0, flushed = false;",
+        "    function checkDone() { if (flushed && pendingBlobs === 0) self.postMessage({ done: true }); }",
+        "    function getDesc(track) {",
+        "      var trak = mp4.getTrackById(track.id);",
+        "      if (!trak || !trak.mdia || !trak.mdia.minf || !trak.mdia.minf.stbl || !trak.mdia.minf.stbl.stsd) return undefined;",
+        "      var entries = trak.mdia.minf.stbl.stsd.entries;",
+        "      for (var i = 0; i < entries.length; i++) {",
+        "        var box = entries[i].avcC || entries[i].hvcC || entries[i].vpcC || entries[i].av1C;",
+        "        if (box) {",
+        "          var stream = new DataStream(undefined, 0, DataStream.BIG_ENDIAN);",
+        "          box.write(stream);",
+        "          return new Uint8Array(stream.buffer, 8);",
+        "        }",
+        "      }",
+        "      return undefined;",
+        "    }",
+        "    decoder = new VideoDecoder({",
+        "      output: function (frame) {",
+        "        var iw = frame.displayWidth || frame.codedWidth || W;",
+        "        var ih = frame.displayHeight || frame.codedHeight || H;",
+        "        var s = Math.max(W / iw, H / ih);",
+        "        var dw = iw * s, dh = ih * s;",
+        "        ctx.drawImage(frame, (W - dw) * 0.5, (H - dh) * 0.5, dw, dh);",
+        "        var idx = Math.round((frame.timestamp / 1e6) * 25) + offset;",
+        "        frame.close();",
+        "        pendingBlobs++;",
+        "        canvas.convertToBlob({ type: 'image/jpeg', quality: 0.82 }).then(function (blob) {",
+        "          self.postMessage({ i: idx, blob: blob });",
+        "        }).catch(function () {}).finally(function () {",
+        "          pendingBlobs--; checkDone();",
+        "        });",
+        "      },",
+        "      error: function () { failed = true; self.postMessage({ done: true, skipped: true }); }",
+        "    });",
+        "    mp4.onReady = function (info) {",
+        "      var track = info.videoTracks && info.videoTracks[0];",
+        "      if (!track) { self.postMessage({ done: true, skipped: true }); return; }",
+        "      var cfg = { codec: track.codec, hardwareAcceleration: 'prefer-hardware' };",
+        "      var desc = getDesc(track);",
+        "      if (desc) cfg.description = desc;",
+        "      try { decoder.configure(cfg); } catch (err) { self.postMessage({ done: true, skipped: true }); return; }",
+        "      mp4.setExtractionOptions(track.id, null, { nbSamples: 100000 });",
+        "      mp4.start();",
+        "    };",
+        "    mp4.onSamples = function (id, user, samples) {",
+        "      if (failed) return;",
+        "      for (var i = 0; i < samples.length; i++) {",
+        "        var sp = samples[i];",
+        "        try {",
+        "          decoder.decode(new EncodedVideoChunk({",
+        "            type: sp.is_sync ? 'key' : 'delta',",
+        "            timestamp: (sp.cts * 1e6) / sp.timescale,",
+        "            duration: (sp.duration * 1e6) / sp.timescale,",
+        "            data: sp.data",
+        "          }));",
+        "        } catch (err) {}",
+        "      }",
+        "      decoder.flush().then(function () { flushed = true; checkDone(); }).catch(function () { flushed = true; checkDone(); });",
+        "    };",
+        "    mp4.onError = function () { self.postMessage({ done: true, skipped: true }); };",
+        "    mp4.appendBuffer(ab);",
+        "    mp4.flush();",
+        "  } catch (err) {",
+        "    self.postMessage({ done: true, skipped: true });",
+        "  }",
+        "};"
+      ].join('\n');
+
+      var sharedWorkerUrl = null;
+      function spawnClipWorker(url, offset) {
+        if (typeof Worker !== 'function' || typeof Blob !== 'function') return;
+        try {
+          if (!sharedWorkerUrl) {
+            sharedWorkerUrl = URL.createObjectURL(new Blob([workerCode], { type: 'application/javascript' }));
+          }
+          var worker = new Worker(sharedWorkerUrl);
+          worker.onmessage = function (ev) {
+            var d = ev.data;
+            if (!d) return;
+            if (typeof d.i === 'number' && d.blob && d.i >= 0 && d.i < TOTAL_FRAMES) {
+              frameBlobs[d.i] = d.blob;
+              if (!hasDecodedAny) hasDecodedAny = true;
+              if (d.i === 0 || Math.abs(d.i - lastF) <= 10) {
+                requestBitmap(d.i);
+                needsRedraw = true;
+              }
+            }
+            if (d.done) worker.terminate();
+          };
+          worker.onerror = function () { worker.terminate(); };
+          worker.postMessage({ url: url, offset: offset, w: DECODE_W, h: DECODE_H });
+        } catch (e) {}
+      }
+
+      function startMediaPipeline() {
+        loadFallbackStills();
+        spawnClipWorker(ASSETS.clipA, 0);
+        spawnClipWorker(ASSETS.clipB, 106);
+      }
+
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(startMediaPipeline, { timeout: 500 });
+      } else {
+        setTimeout(startMediaPipeline, 120);
+      }
+
+      /* --------------------------------------------------------
+         BEAT METADATA CACHE (skip inactive beats with zero writes)
+         -------------------------------------------------------- */
+      var beats = Array.prototype.map.call(document.querySelectorAll('.beat'), function (el) {
+        var lines = Array.prototype.slice.call(el.querySelectorAll('.ln'));
+        var stagger = parseFloat(el.getAttribute('data-stagger')) || 0;
+        var n = lines.length;
+        var d0 = stagger > 0 ? Math.max(0.06, 0.27 - stagger * (n - 1)) : 0.13;
+        return {
+          el: el,
+          lines: lines,
+          tin: parseFloat(el.getAttribute('data-tin')) || 0,
+          tout: parseFloat(el.getAttribute('data-tout')) || 999,
+          stagger: stagger,
+          d0: d0,
+          active: false
+        };
+      });
+
+      function updateBeats(t) {
+        for (var i = 0; i < beats.length; i++) {
+          var b = beats[i];
+          var outside = t < b.tin - 0.01 || (b.tout < 900 && t > b.tout + 0.14);
+          if (outside && !b.active) continue;
+
+          var anyVisible = false;
+          for (var j = 0; j < b.lines.length; j++) {
+            var ln = b.lines[j];
+            var pin = clamp((t - b.tin - j * b.stagger) / b.d0, 0, 1);
+            var pout = b.tout >= 900 ? 0 : clamp((t - b.tout) / 0.13, 0, 1);
+            var e = 1 - Math.pow(1 - pin, 3);
+            var op = e * (1 - pout);
+            if (op > 0.002) {
+              anyVisible = true;
+              var blur = (1 - e) * 14 + pout * 12;
+              var ty = (1 - e) * 0.32;
+              ln.style.opacity = op.toFixed(3);
+              ln.style.filter = blur > 0.05 ? 'blur(' + blur.toFixed(2) + 'px)' : 'none';
+              ln.style.transform = ty > 0.001 ? 'translateY(' + ty.toFixed(3) + 'em)' : 'none';
+            } else {
+              ln.style.opacity = '0';
+              ln.style.filter = 'none';
+            }
+          }
+          if (anyVisible !== b.active) {
+            b.active = anyVisible;
+            b.el.style.visibility = anyVisible ? 'visible' : 'hidden';
+          }
+        }
+      }
+
+      /* --------------------------------------------------------
+         MAIN rAF LOOP (zero forced layout reads)
+         -------------------------------------------------------- */
+      var lastT = -1;
+      var heroHidden = false;
+
+      function tick(now) {
+        if (lenis) lenis.raf(now);
+
+        var sy = window.scrollY || window.pageYOffset || 0;
+        var p = clamp(sy / maxScroll, 0, 1);
+        var t = p * REEL_DURATION;
+        var f = reelToFrame(t);
+
+        if (f !== lastF) {
+          scrollDir = f >= lastF ? 1 : -1;
+          lastF = f;
+        }
+
+        if (needsRedraw || Math.abs(f - lastDrawnF) > 0.02) {
+          renderFrame(f);
+          lastDrawnF = f;
+          needsRedraw = false;
+        }
+
+        if (Math.abs(t - lastT) > 0.0005) {
+          lastT = t;
+          var q = clamp((t - 1.30) / 0.13, 0, 1);
+          if (q >= 1) {
+            if (!heroHidden) {
+              heroHidden = true;
+              heroUi.style.opacity = '0';
+              heroUi.style.filter = 'none';
+              heroUi.style.visibility = 'hidden';
+            }
+          } else {
+            if (heroHidden) {
+              heroHidden = false;
+              heroUi.style.visibility = 'visible';
+            }
+            heroUi.style.opacity = (1 - q).toFixed(3);
+            heroUi.style.filter = q > 0.002 ? 'blur(' + (10 * q).toFixed(2) + 'px)' : 'none';
+          }
+
+          updateBeats(t);
+        }
+
+        requestAnimationFrame(tick);
+      }
+
+      measure();
+      requestAnimationFrame(tick);
+    })();
+  </script>
+</body>
+</html>

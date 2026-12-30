@@ -1,0 +1,6 @@
+{
+  "name": "Maison Levain",
+  "description": "A Paris bakery for bread, viennoiserie, and good mornings. Naturally leavened, baked fresh each day in the city.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
